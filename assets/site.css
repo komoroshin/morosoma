@@ -2141,6 +2141,25 @@ a.textlink:active {
 
 /* v6.2 — compact early offer and contextual voices */
 .early-offer{padding:34px 0 42px;border-top:1px solid var(--line)}
+.groups-offer{display:grid;grid-template-columns:0.9fr 1.2fr auto;align-items:center;gap:25px;padding:30px 0;margin-top:19px;border-bottom:1px solid var(--line)}
+.groups-offer h3{margin-top:8px;font-size:32px}
+.groups-offer p{color:var(--muted);font-size:14px}
+.groups-offer .groups-action{display:flex;align-items:center;justify-content:flex-end}
+.groups-offer .textlink{display:inline-flex;align-items:center;font-size:14px;color:var(--deep);font-weight:400;text-decoration:none}
+.groups-offer .textlink:hover{text-decoration:underline}
+.groups-offer .link-arrow{margin-left:6px}
+@media (max-width:900px){
+  .groups-offer{grid-template-columns:1fr auto}
+  .groups-offer>p{grid-column:1/-1;grid-row:2}
+}
+@media (max-width:650px){
+  .head-right nav a.nav-organizers{display:flex !important}
+  .head-right nav{flex-direction:row !important;flex-wrap:nowrap !important;align-items:center !important;gap:12px !important}
+  .groups-offer{grid-template-columns:1fr;gap:13px;padding:25px 0}
+  .groups-offer>p,.groups-offer .groups-action{grid-row:auto;grid-column:auto}
+  .groups-offer .groups-action{justify-content:flex-start}
+}
+
 .early-offer h2{font-size:clamp(28px,3.3vw,42px);margin:8px 0 22px;letter-spacing:-.035em}
 .early-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,5vw,72px)}
 .early-grid article{min-width:0;border-top:1px solid var(--line);padding-top:18px}

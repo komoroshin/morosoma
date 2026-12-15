@@ -164,6 +164,7 @@
   padding: 26px 0;
   color: var(--muted);
   font-size: 12px;
+  flex-wrap: wrap;
 }
 .stories-footer .brand {
   font-size: 20px;
